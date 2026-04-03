@@ -1,0 +1,17 @@
+{
+  "name": "counter-backend",
+  "version": "1.0.0",
+  "description": "one endpoint counter app",
+  "license": "ISC",
+  "author": "Pritam",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.3"
+  }
+}

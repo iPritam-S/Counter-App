@@ -1,0 +1,76 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Layout */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+}
+
+/* App wrapper */
+.app {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+/* Card component */
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.title {
+    font-size: 1.4rem;
+    color: #444;
+    font-weight: 500;
+}
+
+/* Counter display */
+.counter {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #111;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    justify-content: center;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #111;
+    color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: #333;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: scale(0.97);
+}
